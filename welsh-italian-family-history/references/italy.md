@@ -6,7 +6,7 @@
 3. Civil records and Antenati
 4. The best record: marriage papers
 5. Church records
-6. Writing to a comune
+6. Going further
 
 ## 1. Find the exact place
 
@@ -61,8 +61,9 @@ Find the marriage first, take its number, then look for the folder with that num
 
 Parish registers go back further than civil ones, often to the late 1500s, and are written in Latin. Many are still in the parish or the diocesan archive. Search the FamilySearch catalogue by place name for filmed copies. Some couples married only in church and never registered the marriage, so a missing civil marriage is not proof of anything.
 
-## 6. Writing to a comune
+## 6. Going further
 
-Write in Italian to the Ufficio di Stato Civile. Keep it short and polite. Ask for one or two records, and give full names, the best date range and the parents if known. Ask for an *estratto con paternita e maternita* (an extract that names the parents), or a copy of the full entry. Small offices are busy, so allow weeks.
+- `antenati.md`: searching the portal step by step
+- `writing-to-italy.md`: which office to ask, and letters to copy
 
 Citizenship rules change. For any question about claiming Italian citizenship, check the current law and point to an Italian consulate or a lawyer.

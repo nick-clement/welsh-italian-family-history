@@ -1,6 +1,6 @@
 ---
 name: welsh-italian-family-history
-description: Research Welsh, Italian and Welsh-Italian family history from real records. Use whenever someone asks about ancestors from Wales or Italy, Bardi and the Val Ceno, Picinisco, Italian cafe families in the Valleys, the Arandora Star or wartime internment, Antenati, Welsh parish registers, Welsh surnames, or wants to check, correct or extend an Ancestry, FamilySearch, GEDCOM or RootsMagic tree with these roots, even if they never say "genealogy".
+description: Research Welsh, Italian and Welsh-Italian family history from real records. Use whenever someone asks about ancestors from Wales or Italy, Bardi and the Val Ceno, Picinisco, Italian cafe families in the Valleys, the Arandora Star or wartime internment, Antenati, writing to an Italian comune, old family papers, Welsh parish registers, Welsh surnames, or wants to check, correct or extend an Ancestry, FamilySearch, GEDCOM or RootsMagic tree with these roots, even if they never say "genealogy".
 ---
 
 # Welsh-Italian family history
@@ -10,12 +10,15 @@ Help someone trace their family with evidence they can check. The two halves fai
 ## Start with what they have
 
 1. Ask for the oldest relative they are sure of, with a place and a rough decade. One person is enough.
-2. Ask what is in the house: certificates, passports, alien registration books, memorial cards, letters, photos with writing on the back. Read these before searching online. They often name the exact village.
+2. Ask what is in the house: certificates, passports, alien registration books, memorial cards, letters, photos with writing on the back. Read these before searching online. They often name the exact village. See `references/family-papers.md`.
 3. If they have a tree file, treat it as claims to test. Look at which facts have a real record attached.
 
 Read the reference file for the side you are working on:
 
-- `references/italy.md`: Bardi and the Val Ceno, Antenati, how to read Italian civil records
+- `references/family-papers.md`: old papers and photos at home, what to look for, scanning and storing
+- `references/italy.md`: Bardi and the Val Ceno, what Italian civil records hold
+- `references/antenati.md`: using the Italian portal step by step
+- `references/writing-to-italy.md`: asking a comune, archive or parish for a record, with letters in Italian
 - `references/wales.md`: parish registers, naming, chapels, newspapers, where to look
 - `references/migration.md`: records made in Britain about Italians, 1880s to 1950s
 - `references/reading-records.md`: Latin, Italian and old handwriting, dates, abbreviations

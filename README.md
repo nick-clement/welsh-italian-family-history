@@ -7,7 +7,9 @@ It came out of tracing one family from Bardi in Italy and from the South Wales v
 ## What it does
 
 - Works back one generation at a time and grades each link as proven, probable or a lead
-- Finds the right Italian comune and reads Antenati records, including marriage papers
+- Explains what old passports, letters, photos and certificates can tell you, and how to scan and store them
+- Finds the right Italian comune and walks through Antenati, including marriage papers
+- Helps you write to Italian offices, with letters in Italian to copy
 - Deals with Welsh surnames, parish registers and chapels
 - Covers records about Italians in Britain: alien registration, naturalisation and wartime internment
 - Checks an existing tree for wrong branches
@@ -23,6 +25,7 @@ It came out of tracing one family from Bardi in Italy and from the South Wales v
 - "My grandad ran a cafe in Tonypandy and came from Bardi. Where do I start?"
 - "Check this GEDCOM for ancestors that can't be right."
 - "What does this Italian birth record say?"
+- "Write to the comune for my great-grandmother's birth record."
 
 ## Before you share your own research
 
