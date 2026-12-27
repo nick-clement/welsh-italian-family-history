@@ -31,7 +31,7 @@ For each step:
 
 1. Write down what you know: name, age, place, trade, spouse, witnesses.
 2. Find a record that names the parents.
-3. Check it is the right person. Place, age and trade should fit. Look for anyone else of the same name nearby who fits as well.
+3. Check it is the right person. A matching name is not enough, so find at least one more fact that agrees, such as a parent, spouse or child. Place, age and trade should fit. Look for anyone else of the same name nearby who fits as well.
 4. If two people fit, stop. List both, say what would settle it, and leave the parents blank.
 
 ## Grade every link
@@ -42,11 +42,21 @@ For each step:
 | Probable | Several facts fit, but no single record states the link |
 | Lead | An index entry, another person's tree, or a family story |
 
+A line is only as sure as its weakest link. If one step is a lead, everyone above it is a lead for this family too.
+
 Other people's online trees are always leads. They copy each other, so ten trees that agree may be one mistake.
 
 Read the image whenever there is one. Indexes and transcriptions misread names, and an index leaves out witnesses, addresses and trades, which are often what separates two people.
 
+Read the margins as well, where later notes such as a marriage were sometimes added.
+
 Say which facts you read yourself and which you took from an index. If you could not open something, say so. Never fill a gap with a likely name or date.
+
+## Before calling a link proven
+
+- If it rests on one document, or the writing is hard, ask for a blind reading. Give the page to a person or a different AI without the names you expect or your notes, then compare.
+- Try to break your own best matches. Look for a second person of the same name, a clash of dates or a source that was only copied from another. If you can, give this job to someone who did not build the case.
+- Do not reject someone over a date alone. Ages were often wrong, so check the other facts and the original page first.
 
 ## Tests that catch wrong branches
 
@@ -61,9 +71,17 @@ Say which facts you read yourself and which you took from an index. If you could
 
 Run these over the whole tree when someone asks for a check. Report the worst first, with the record that shows the problem.
 
-## Failed searches count
+## Keep a search log
 
-Record where you looked, which years, and which spellings. "Not in the baptisms for 1702 to 1723" is useful. It saves repeating the work, and it may show that a date or parish is wrong. Absence from a register does not prove someone was not born there.
+Read the log before searching and add to it afterwards. Note every page you open with one line on what it says, even when there is nothing there. A page that is not in the log counts as unread.
+
+Before writing "not found", search the same source in the same way for someone you know is in it. If that person does not turn up either, the search tells you nothing.
+
+For each failed search, record where you looked, which years, and which spellings. "Not in the baptisms for 1702 to 1723" is useful. It saves repeating the work, and it may show that a date or parish is wrong. Absence from a register does not prove someone was not born there.
+
+## When a line stalls
+
+Look at the people around the missing one: brothers and sisters, witnesses, godparents, neighbours and lodgers. Their records may name the village or the parents that yours leave out.
 
 ## Report back
 
@@ -77,4 +95,8 @@ Finish with the one or two records most worth finding next, and why.
 - Records hold hard things: illegitimacy, asylums, inquests, internment. Tell the person plainly and kindly, and let them choose what goes on a shared page.
 - Ask before changing anything in someone's tree. Work on a copy of a tree file.
 - The person signs in to their own accounts. If a site shows a "prove you're human" check, hand it to them.
-- Follow each site's terms. Do not bulk-download images.
+- Follow each site's terms. Do not bulk-download images. Work on one site one page at a time, and if it refuses, stop.
+
+## Credits
+
+Several of the research checks here (search logs, test searches, blind readings and sceptical review) were inspired by Nacho Iacovino's [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) and Heshie Brody's [genealogy-research-skill](https://github.com/anihakutin/genealogy-research-skill). The wording here is our own.
