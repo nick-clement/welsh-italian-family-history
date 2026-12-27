@@ -44,6 +44,8 @@ For each step:
 
 A line is only as sure as its weakest link. If one step is a lead, everyone above it is a lead for this family too.
 
+To decide what to check first, count how many ancestors sit behind each link that is not proven. The one with the most people depending on it, and close to the present, usually comes first. Give the count when you report.
+
 Other people's online trees are always leads. They copy each other, so ten trees that agree may be one mistake.
 
 Read the image whenever there is one. Indexes and transcriptions misread names, and an index leaves out witnesses, addresses and trades, which are often what separates two people.
