@@ -54,6 +54,14 @@ Names are in Latin on the page only. The person was William at home.
 - Copy the spelling as written, then add the modern form.
 - Signature or mark: note which. It can separate two men of the same name.
 
+## Keep what it says apart from what it means
+
+Write these down separately, so a guess never passes for what is on the page:
+
+1. The exact words, with the spelling and any gaps as they are. If you cannot read a word, write [illegible].
+2. The translation.
+3. What you think it means, and why. For example, "Giovanni Rossi is a witness. The record does not say he is related."
+
 ## Printed registers
 
 Printed or typed copies are quick to search and very useful. Check anything important against the original, because editors misread too.
